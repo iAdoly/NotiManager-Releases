@@ -4,9 +4,9 @@
 
 ## التحميل
 
-[تحميل APK مباشرةً · 92 MB](https://github.com/iAdoly/NotiManager-Releases/releases/download/v0.8.8.1/NotificationFilter-0.8.8.1-build20.apk) · [صفحة أحدث إصدار](https://github.com/iAdoly/NotiManager-Releases/releases/latest)
+[تحميل APK مباشرةً · 92 MB](https://github.com/iAdoly/NotiManager-Releases/releases/download/v0.8.8.2/NotificationFilter-0.8.8.2-build21.apk) · [صفحة أحدث إصدار](https://github.com/iAdoly/NotiManager-Releases/releases/latest)
 
-الإصدار الحالي **0.8.8.1 (build 20)**.
+الإصدار الحالي **0.8.8.2 (build 21)**.
 
 ## المتطلبات والتثبيت
 
@@ -25,9 +25,9 @@
 
 ملف APK موقّع بنفس شهادة النسخ السابقة، ويُثبّت كتحديث على Android 13 وما بعده.
 
-اسم الملف `NotificationFilter-0.8.8.1-build20.apk` وحجمه 92,300,683 بايت.
+اسم الملف `NotificationFilter-0.8.8.2-build21.apk` وحجمه 92,300,683 بايت.
 
-بصمة SHA-256 هي `08F4BCC3A902F72752A07A7A78ADE64F7B212A7CDB1AB1B0EF87E07FB7329AE7`.
+بصمة SHA-256 هي `E31C061CCFFC4B89855027193B6D2ED049D6048EE1777D2E6CCAD0A6BF78F23C`.
 
 ## الملاحظات والمشكلات
 
